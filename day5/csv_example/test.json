@@ -1,0 +1,8 @@
+{
+    "name": "ivan",
+    "age": 33,
+    "email_addresses": [
+        "ivan@yahoo.com",
+        "ivan@gmail.com"
+    ]
+}

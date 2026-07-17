@@ -1,0 +1,2 @@
+x="Ivan"
+print(x)
